@@ -29,18 +29,35 @@ void swap_values() {
     (void)b;
 }
 
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
 extern "C" int golden_summit();
-extern "C" void prime_thicket();
-extern "C" void mellow_haven();
-extern "C" void misty_canyon();
+extern "C" void calm_hollow();
+extern "C" void ivory_harbor();
+extern "C" void frost_ripple();
+extern "C" void quiet_crescent();
 
 int main() {
     triangular_number();
     reverse_text();
     text_length();
     swap_values();
-    prime_thicket();
-    mellow_haven();
-    misty_canyon();
+    shift_right();
+    binomial_small();
+    calm_hollow();
+    ivory_harbor();
+    frost_ripple();
+    quiet_crescent();
     return golden_summit();
 }
