@@ -42,11 +42,29 @@ void binomial_small() {
     (void)result;
 }
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
 extern "C" int golden_summit();
-extern "C" void calm_hollow();
-extern "C" void ivory_harbor();
-extern "C" void frost_ripple();
-extern "C" void quiet_crescent();
+extern "C" void lunar_beacon();
+extern "C" void swift_fjord();
+extern "C" void calm_canyon();
 
 int main() {
     triangular_number();
@@ -55,9 +73,10 @@ int main() {
     swap_values();
     shift_right();
     binomial_small();
-    calm_hollow();
-    ivory_harbor();
-    frost_ripple();
-    quiet_crescent();
+    gcd_triple();
+    greatest_divisor();
+    lunar_beacon();
+    swift_fjord();
+    calm_canyon();
     return golden_summit();
 }
