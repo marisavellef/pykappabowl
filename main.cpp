@@ -61,10 +61,23 @@ void greatest_divisor() {
     (void)a;
 }
 
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
 extern "C" int golden_summit();
-extern "C" void lunar_beacon();
-extern "C" void swift_fjord();
-extern "C" void calm_canyon();
+extern "C" void serene_prism();
+extern "C" void gentle_willow();
+extern "C" void calm_compass();
+extern "C" void amber_fjord();
 
 int main() {
     triangular_number();
@@ -75,8 +88,11 @@ int main() {
     binomial_small();
     gcd_triple();
     greatest_divisor();
-    lunar_beacon();
-    swift_fjord();
-    calm_canyon();
+    midpoint_value();
+    absolute_diff();
+    serene_prism();
+    gentle_willow();
+    calm_compass();
+    amber_fjord();
     return golden_summit();
 }
